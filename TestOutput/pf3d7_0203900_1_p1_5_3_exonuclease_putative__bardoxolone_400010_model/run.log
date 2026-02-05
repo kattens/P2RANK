@@ -1,0 +1,41 @@
+[INFO] Console - predicting pockets for proteins from dataset [pf3d7_0203900_1_p1_5_3_exonuclease_putative__bardoxolone_400010_model.cif]
+[INFO] PredictPocketsRoutine - outdir: /Users/kattayunensafitakaldani/Documents/P2RANK/TestOutput/pf3d7_0203900_1_p1_5_3_exonuclease_putative__bardoxolone_400010_model
+[INFO] Model - Loading model from directory (v3 format): /Users/kattayunensafitakaldani/Documents/P2RANK/p2rank/models/default
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Dataset - processing dataset [pf3d7_0203900_1_p1_5_3_exonuclease_putative__bardoxolone_400010_model.cif] using 0 threads
+[INFO] Dataset - 
+------------------------------------------------------------------------------------------------------------------------
+processing [pf3d7_0203900_1_p1_5_3_exonuclease_putative__bardoxolone_400010_model.cif] (1/1)
+------------------------------------------------------------------------------------------------------------------------
+
+[INFO] Console - processing [pf3d7_0203900_1_p1_5_3_exonuclease_putative__bardoxolone_400010_model.cif] (1/1)
+[INFO] Protein - loading protein [/Users/kattayunensafitakaldani/Documents/P2RANK/AFTest/pf3d7_0203900_1_p1_5_3_exonuclease_putative__bardoxolone_400010_model.cif]
+[INFO] PdbUtils - loading file [/Users/kattayunensafitakaldani/Documents/P2RANK/AFTest/pf3d7_0203900_1_p1_5_3_exonuclease_putative__bardoxolone_400010_model.cif]
+[INFO] Struct - all groups in chain A: 577
+[INFO] Struct - all groups in chain A: 577
+[INFO] Struct - 577 groups in chain A
+[INFO] Protein - structure atoms: 4840
+[INFO] Protein - protein   atoms: 4742
+[INFO] Protein - ignoring ligands
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Protein - SAS points: 16261
+[INFO] Protein - exposed protein atoms: 3760 of 4742
+[INFO] SLinkClusterer - clustering [75] elements
+[INFO] SLinkClusterer - clusters: [id:1( 2 ), id:14( 4 ), id:25( 2 ), id:33( 33 ), id:36( 2 ), id:43( 1 ), id:45( 2 ), id:60( 6 ), id:63( 2 ), id:67( 7 ), id:69( 3 ), id:74( 11 )]
+[INFO] SLinkClusterer - clusters together: 75 / 75
+[INFO] PocketPredictor - PREDICTING POCKETS.... ====================================
+[INFO] PocketPredictor - SAS POINTS: 16261
+[INFO] PocketPredictor - LIGANDABLE POINTS: 75
+[INFO] PocketPredictor - CLUSTERS: 12
+[INFO] PocketPredictor - FILTERED CLUSTERS: 6
+[INFO] PocketPredictor - pocket 1 -  surf_atoms:  40   points:  33   score:   15.2
+[INFO] PocketPredictor - pocket 2 -  surf_atoms:  22   points:  11   score:    4.0
+[INFO] PocketPredictor - pocket 3 -  surf_atoms:  13   points:   7   score:    1.9
+[INFO] PocketPredictor - pocket 4 -  surf_atoms:  12   points:   6   score:    1.7
+[INFO] PocketPredictor - pocket 5 -  surf_atoms:  13   points:   4   score:    1.3
+[INFO] PocketPredictor - pocket 6 -  surf_atoms:  14   points:   3   score:    0.9
+[INFO] PredictionVisualizer - copying [/Users/kattayunensafitakaldani/Documents/P2RANK/AFTest/pf3d7_0203900_1_p1_5_3_exonuclease_putative__bardoxolone_400010_model.cif] to [/Users/kattayunensafitakaldani/Documents/P2RANK/TestOutput/pf3d7_0203900_1_p1_5_3_exonuclease_putative__bardoxolone_400010_model/visualizations/data/pf3d7_0203900_1_p1_5_3_exonuclease_putative__bardoxolone_400010_model.cif]
+[INFO] Console - predicting pockets finished in 0 hours 0 minutes 4.123 seconds
+[INFO] Console - results saved to directory [/Users/kattayunensafitakaldani/Documents/P2RANK/TestOutput/pf3d7_0203900_1_p1_5_3_exonuclease_putative__bardoxolone_400010_model]
+[INFO] Console - 
+[INFO] Console - Finished successfully in 0 hours 0 minutes 5.073 seconds.

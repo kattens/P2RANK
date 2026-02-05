@@ -1,0 +1,52 @@
+[INFO] Console - predicting pockets for proteins from dataset [Q8IL26]
+[INFO] PredictPocketsRoutine - outdir: /Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/Q8IL26
+[INFO] Model - Loading model from directory (v3 format): /Users/kattayunensafitakaldani/Documents/P2RANK/p2rank/models/default
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Dataset - processing dataset [Q8IL26] using 0 threads
+[INFO] Dataset - 
+------------------------------------------------------------------------------------------------------------------------
+processing [Q8IL26] (1/1)
+------------------------------------------------------------------------------------------------------------------------
+
+[INFO] Console - processing [Q8IL26] (1/1)
+[INFO] Protein - loading protein [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/Q8IL26]
+[INFO] PdbUtils - loading file [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/Q8IL26]
+[INFO] Struct - all groups in chain A: 1558
+[INFO] Struct - all groups in chain A: 1558
+[INFO] Struct - 1558 groups in chain A
+[INFO] Protein - structure atoms: 12968
+[INFO] Protein - protein   atoms: 12813
+[INFO] Protein - ignoring ligands
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Protein - SAS points: 47864
+[INFO] Protein - exposed protein atoms: 11062 of 12813
+[INFO] SLinkClusterer - clustering [251] elements
+[INFO] SLinkClusterer - clusters: [id:2( 1 ), id:3( 1 ), id:10( 3 ), id:11( 1 ), id:12( 1 ), id:16( 1 ), id:17( 15 ), id:35( 1 ), id:41( 24 ), id:47( 4 ), id:56( 1 ), id:57( 2 ), id:61( 3 ), id:62( 7 ), id:64( 1 ), id:82( 3 ), id:95( 1 ), id:98( 29 ), id:99( 1 ), id:102( 1 ), id:104( 4 ), id:105( 1 ), id:109( 4 ), id:110( 1 ), id:111( 1 ), id:112( 1 ), id:117( 1 ), id:118( 1 ), id:119( 1 ), id:120( 1 ), id:121( 1 ), id:122( 1 ), id:124( 2 ), id:129( 10 ), id:146( 12 ), id:149( 2 ), id:152( 1 ), id:153( 1 ), id:162( 16 ), id:163( 1 ), id:165( 1 ), id:168( 1 ), id:170( 2 ), id:172( 1 ), id:179( 5 ), id:197( 2 ), id:203( 7 ), id:215( 5 ), id:230( 63 )]
+[INFO] SLinkClusterer - clusters together: 251 / 251
+[INFO] PocketPredictor - PREDICTING POCKETS.... ====================================
+[INFO] PocketPredictor - SAS POINTS: 47864
+[INFO] PocketPredictor - LIGANDABLE POINTS: 251
+[INFO] PocketPredictor - CLUSTERS: 49
+[INFO] PocketPredictor - FILTERED CLUSTERS: 17
+[INFO] PocketPredictor - pocket 1 -  surf_atoms:  79   points:  63   score:   25.0
+[INFO] PocketPredictor - pocket 2 -  surf_atoms:  42   points:  24   score:   10.2
+[INFO] PocketPredictor - pocket 3 -  surf_atoms:  33   points:  29   score:    9.6
+[INFO] PocketPredictor - pocket 4 -  surf_atoms:  31   points:  16   score:    6.0
+[INFO] PocketPredictor - pocket 5 -  surf_atoms:  32   points:  15   score:    4.8
+[INFO] PocketPredictor - pocket 6 -  surf_atoms:  26   points:  12   score:    4.3
+[INFO] PocketPredictor - pocket 7 -  surf_atoms:  27   points:  10   score:    3.9
+[INFO] PocketPredictor - pocket 8 -  surf_atoms:  32   points:   7   score:    2.9
+[INFO] PocketPredictor - pocket 9 -  surf_atoms:  23   points:   5   score:    2.6
+[INFO] PocketPredictor - pocket10 -  surf_atoms:  13   points:   5   score:    2.1
+[INFO] PocketPredictor - pocket11 -  surf_atoms:  18   points:   7   score:    1.8
+[INFO] PocketPredictor - pocket12 -  surf_atoms:  14   points:   4   score:    1.6
+[INFO] PocketPredictor - pocket13 -  surf_atoms:  15   points:   3   score:    1.2
+[INFO] PocketPredictor - pocket14 -  surf_atoms:  13   points:   4   score:    1.1
+[INFO] PocketPredictor - pocket15 -  surf_atoms:  14   points:   4   score:    1.1
+[INFO] PocketPredictor - pocket16 -  surf_atoms:  12   points:   3   score:    0.9
+[INFO] PocketPredictor - pocket17 -  surf_atoms:   6   points:   3   score:    0.7
+[INFO] PredictionVisualizer - copying [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/Q8IL26] to [/Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/Q8IL26/visualizations/data/Q8IL26]
+[INFO] Console - predicting pockets finished in 0 hours 0 minutes 4.788 seconds
+[INFO] Console - results saved to directory [/Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/Q8IL26]
+[INFO] Console - 
+[INFO] Console - Finished successfully in 0 hours 0 minutes 5.713 seconds.

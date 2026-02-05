@@ -1,0 +1,37 @@
+[INFO] Console - predicting pockets for proteins from dataset [C0H5B8]
+[INFO] PredictPocketsRoutine - outdir: /Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/C0H5B8
+[INFO] Model - Loading model from directory (v3 format): /Users/kattayunensafitakaldani/Documents/P2RANK/p2rank/models/default
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Dataset - processing dataset [C0H5B8] using 0 threads
+[INFO] Dataset - 
+------------------------------------------------------------------------------------------------------------------------
+processing [C0H5B8] (1/1)
+------------------------------------------------------------------------------------------------------------------------
+
+[INFO] Console - processing [C0H5B8] (1/1)
+[INFO] Protein - loading protein [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/C0H5B8]
+[INFO] PdbUtils - loading file [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/C0H5B8]
+[INFO] Struct - all groups in chain A: 328
+[INFO] Struct - all groups in chain A: 328
+[INFO] Struct - 328 groups in chain A
+[INFO] Protein - structure atoms: 2680
+[INFO] Protein - protein   atoms: 2635
+[INFO] Protein - ignoring ligands
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Protein - SAS points: 5906
+[INFO] Protein - exposed protein atoms: 1725 of 2635
+[INFO] SLinkClusterer - clustering [50] elements
+[INFO] SLinkClusterer - clusters: [id:16( 2 ), id:17( 1 ), id:23( 1 ), id:24( 1 ), id:34( 38 ), id:46( 4 ), id:48( 2 ), id:49( 1 )]
+[INFO] SLinkClusterer - clusters together: 50 / 50
+[INFO] PocketPredictor - PREDICTING POCKETS.... ====================================
+[INFO] PocketPredictor - SAS POINTS: 5906
+[INFO] PocketPredictor - LIGANDABLE POINTS: 50
+[INFO] PocketPredictor - CLUSTERS: 8
+[INFO] PocketPredictor - FILTERED CLUSTERS: 2
+[INFO] PocketPredictor - pocket 1 -  surf_atoms:  45   points:  38   score:   14.0
+[INFO] PocketPredictor - pocket 2 -  surf_atoms:  15   points:   4   score:    1.5
+[INFO] PredictionVisualizer - copying [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/C0H5B8] to [/Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/C0H5B8/visualizations/data/C0H5B8]
+[INFO] Console - predicting pockets finished in 0 hours 0 minutes 2.504 seconds
+[INFO] Console - results saved to directory [/Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/C0H5B8]
+[INFO] Console - 
+[INFO] Console - Finished successfully in 0 hours 0 minutes 3.429 seconds.

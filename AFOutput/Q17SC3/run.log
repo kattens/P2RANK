@@ -1,0 +1,39 @@
+[INFO] Console - predicting pockets for proteins from dataset [Q17SC3]
+[INFO] PredictPocketsRoutine - outdir: /Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/Q17SC3
+[INFO] Model - Loading model from directory (v3 format): /Users/kattayunensafitakaldani/Documents/P2RANK/p2rank/models/default
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Dataset - processing dataset [Q17SC3] using 0 threads
+[INFO] Dataset - 
+------------------------------------------------------------------------------------------------------------------------
+processing [Q17SC3] (1/1)
+------------------------------------------------------------------------------------------------------------------------
+
+[INFO] Console - processing [Q17SC3] (1/1)
+[INFO] Protein - loading protein [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/Q17SC3]
+[INFO] PdbUtils - loading file [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/Q17SC3]
+[INFO] Struct - all groups in chain A: 452
+[INFO] Struct - all groups in chain A: 452
+[INFO] Struct - 452 groups in chain A
+[INFO] Protein - structure atoms: 3626
+[INFO] Protein - protein   atoms: 3588
+[INFO] Protein - ignoring ligands
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Protein - SAS points: 7451
+[INFO] Protein - exposed protein atoms: 2352 of 3588
+[INFO] SLinkClusterer - clustering [68] elements
+[INFO] SLinkClusterer - clusters: [id:1( 2 ), id:2( 1 ), id:3( 1 ), id:8( 2 ), id:9( 1 ), id:13( 2 ), id:44( 31 ), id:46( 1 ), id:47( 4 ), id:58( 17 ), id:62( 1 ), id:63( 4 ), id:64( 1 )]
+[INFO] SLinkClusterer - clusters together: 68 / 68
+[INFO] PocketPredictor - PREDICTING POCKETS.... ====================================
+[INFO] PocketPredictor - SAS POINTS: 7451
+[INFO] PocketPredictor - LIGANDABLE POINTS: 68
+[INFO] PocketPredictor - CLUSTERS: 13
+[INFO] PocketPredictor - FILTERED CLUSTERS: 4
+[INFO] PocketPredictor - pocket 1 -  surf_atoms:  39   points:  31   score:   14.6
+[INFO] PocketPredictor - pocket 2 -  surf_atoms:  27   points:  17   score:    4.9
+[INFO] PocketPredictor - pocket 3 -  surf_atoms:  20   points:   4   score:    2.0
+[INFO] PocketPredictor - pocket 4 -  surf_atoms:  22   points:   4   score:    1.4
+[INFO] PredictionVisualizer - copying [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/Q17SC3] to [/Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/Q17SC3/visualizations/data/Q17SC3]
+[INFO] Console - predicting pockets finished in 0 hours 0 minutes 2.665 seconds
+[INFO] Console - results saved to directory [/Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/Q17SC3]
+[INFO] Console - 
+[INFO] Console - Finished successfully in 0 hours 0 minutes 3.554 seconds.

@@ -1,0 +1,23 @@
+open data/O44048
+surf
+hide solvent
+color protein #bdbdde
+color ligand magenta
+
+
+color name color_pocket1 #5c93e6
+
+name pocket1_atoms @@serial_number=4986 @@serial_number=4988 @@serial_number=4954 @@serial_number=4956 @@serial_number=4955 @@serial_number=4684 @@serial_number=4723 @@serial_number=4725 @@serial_number=4483 @@serial_number=4484 @@serial_number=4669 @@serial_number=4514 @@serial_number=4515 @@serial_number=4512 @@serial_number=4664 @@serial_number=4666 @@serial_number=4667 @@serial_number=4665 @@serial_number=1211 @@serial_number=1270 @@serial_number=1213 @@serial_number=1239 @@serial_number=1215
+color pocket1_atoms color_pocket1
+
+
+
+open data/O44048_points.pdb.gz
+color by bfactor #2 palette lime:red  range 0,0.7
+
+
+set bgcolor #242455
+transparency 35
+graphics silhouettes true
+lighting full
+view

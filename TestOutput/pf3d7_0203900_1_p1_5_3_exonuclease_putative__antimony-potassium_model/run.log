@@ -1,0 +1,41 @@
+[INFO] Console - predicting pockets for proteins from dataset [pf3d7_0203900_1_p1_5_3_exonuclease_putative__antimony-potassium_model.cif]
+[INFO] PredictPocketsRoutine - outdir: /Users/kattayunensafitakaldani/Documents/P2RANK/TestOutput/pf3d7_0203900_1_p1_5_3_exonuclease_putative__antimony-potassium_model
+[INFO] Model - Loading model from directory (v3 format): /Users/kattayunensafitakaldani/Documents/P2RANK/p2rank/models/default
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Dataset - processing dataset [pf3d7_0203900_1_p1_5_3_exonuclease_putative__antimony-potassium_model.cif] using 0 threads
+[INFO] Dataset - 
+------------------------------------------------------------------------------------------------------------------------
+processing [pf3d7_0203900_1_p1_5_3_exonuclease_putative__antimony-potassium_model.cif] (1/1)
+------------------------------------------------------------------------------------------------------------------------
+
+[INFO] Console - processing [pf3d7_0203900_1_p1_5_3_exonuclease_putative__antimony-potassium_model.cif] (1/1)
+[INFO] Protein - loading protein [/Users/kattayunensafitakaldani/Documents/P2RANK/AFTest/pf3d7_0203900_1_p1_5_3_exonuclease_putative__antimony-potassium_model.cif]
+[INFO] PdbUtils - loading file [/Users/kattayunensafitakaldani/Documents/P2RANK/AFTest/pf3d7_0203900_1_p1_5_3_exonuclease_putative__antimony-potassium_model.cif]
+[INFO] Struct - all groups in chain A: 577
+[INFO] Struct - all groups in chain A: 577
+[INFO] Struct - 577 groups in chain A
+[INFO] Protein - structure atoms: 4826
+[INFO] Protein - protein   atoms: 4742
+[INFO] Protein - ignoring ligands
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Protein - SAS points: 16193
+[INFO] Protein - exposed protein atoms: 3785 of 4742
+[INFO] SLinkClusterer - clustering [85] elements
+[INFO] SLinkClusterer - clusters: [id:13( 3 ), id:28( 2 ), id:38( 45 ), id:47( 2 ), id:49( 1 ), id:55( 1 ), id:68( 5 ), id:70( 2 ), id:71( 1 ), id:72( 1 ), id:78( 6 ), id:79( 1 ), id:80( 2 ), id:82( 3 ), id:83( 10 )]
+[INFO] SLinkClusterer - clusters together: 85 / 85
+[INFO] PocketPredictor - PREDICTING POCKETS.... ====================================
+[INFO] PocketPredictor - SAS POINTS: 16193
+[INFO] PocketPredictor - LIGANDABLE POINTS: 85
+[INFO] PocketPredictor - CLUSTERS: 15
+[INFO] PocketPredictor - FILTERED CLUSTERS: 6
+[INFO] PocketPredictor - pocket 1 -  surf_atoms:  40   points:  45   score:   18.7
+[INFO] PocketPredictor - pocket 2 -  surf_atoms:  25   points:  10   score:    3.4
+[INFO] PocketPredictor - pocket 3 -  surf_atoms:  11   points:   6   score:    2.2
+[INFO] PocketPredictor - pocket 4 -  surf_atoms:  10   points:   5   score:    1.6
+[INFO] PocketPredictor - pocket 5 -  surf_atoms:  17   points:   3   score:    1.6
+[INFO] PocketPredictor - pocket 6 -  surf_atoms:  11   points:   3   score:    0.9
+[INFO] PredictionVisualizer - copying [/Users/kattayunensafitakaldani/Documents/P2RANK/AFTest/pf3d7_0203900_1_p1_5_3_exonuclease_putative__antimony-potassium_model.cif] to [/Users/kattayunensafitakaldani/Documents/P2RANK/TestOutput/pf3d7_0203900_1_p1_5_3_exonuclease_putative__antimony-potassium_model/visualizations/data/pf3d7_0203900_1_p1_5_3_exonuclease_putative__antimony-potassium_model.cif]
+[INFO] Console - predicting pockets finished in 0 hours 0 minutes 4.092 seconds
+[INFO] Console - results saved to directory [/Users/kattayunensafitakaldani/Documents/P2RANK/TestOutput/pf3d7_0203900_1_p1_5_3_exonuclease_putative__antimony-potassium_model]
+[INFO] Console - 
+[INFO] Console - Finished successfully in 0 hours 0 minutes 5.049 seconds.

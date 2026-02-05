@@ -1,0 +1,23 @@
+open data/Q8I272
+surf
+hide solvent
+color protein #bdbdde
+color ligand magenta
+
+
+color name color_pocket1 #5c93e6
+
+name pocket1_atoms @@serial_number=1143 @@serial_number=888 @@serial_number=890 @@serial_number=1145 @@serial_number=1146 @@serial_number=1147 @@serial_number=993 @@serial_number=1282 @@serial_number=1283 @@serial_number=889 @@serial_number=1237 @@serial_number=1308 @@serial_number=1309 @@serial_number=1342 @@serial_number=1144 @@serial_number=1236 @@serial_number=1317 @@serial_number=1318 @@serial_number=1280 @@serial_number=1274 @@serial_number=1021 @@serial_number=1080 @@serial_number=990 @@serial_number=1050
+color pocket1_atoms color_pocket1
+
+
+
+open data/Q8I272_points.pdb.gz
+color by bfactor #2 palette lime:red  range 0,0.7
+
+
+set bgcolor #242455
+transparency 35
+graphics silhouettes true
+lighting full
+view

@@ -1,0 +1,53 @@
+[INFO] Console - predicting pockets for proteins from dataset [1NHG.pdb]
+[INFO] PredictPocketsRoutine - outdir: /Users/kattayunensafitakaldani/Documents/P2RANK/Output/1NHG
+[INFO] Model - Loading model from directory (v3 format): /Users/kattayunensafitakaldani/Documents/P2RANK/p2rank/models/default
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Dataset - processing dataset [1NHG.pdb] using 0 threads
+[INFO] Dataset - 
+------------------------------------------------------------------------------------------------------------------------
+processing [1NHG.pdb] (1/1)
+------------------------------------------------------------------------------------------------------------------------
+
+[INFO] Console - processing [1NHG.pdb] (1/1)
+[INFO] Protein - loading protein [/Users/kattayunensafitakaldani/Documents/P2RANK/malariaPDB/1NHG.pdb]
+[INFO] PdbUtils - loading file [/Users/kattayunensafitakaldani/Documents/P2RANK/malariaPDB/1NHG.pdb]
+[INFO] Struct - all groups in chain A: 229
+[INFO] Struct - all groups in chain B: 229
+[INFO] Struct - all groups in chain C: 60
+[INFO] Struct - all groups in chain D: 60
+[INFO] Struct - all groups in chain A: 229
+[INFO] Struct - 229 groups in chain A
+[INFO] Struct - all groups in chain B: 229
+[INFO] Struct - 229 groups in chain B
+[INFO] Struct - all groups in chain C: 60
+[INFO] Struct - 60 groups in chain C
+[INFO] Struct - all groups in chain D: 60
+[INFO] Struct - 60 groups in chain D
+[INFO] Protein - structure atoms: 4700
+[INFO] Protein - protein   atoms: 4498
+[INFO] Protein - ignoring ligands
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Protein - SAS points: 8202
+[INFO] Protein - exposed protein atoms: 2790 of 4498
+[INFO] SLinkClusterer - clustering [277] elements
+[INFO] SLinkClusterer - clusters: [id:39( 2 ), id:47( 4 ), id:48( 2 ), id:54( 85 ), id:77( 36 ), id:89( 1 ), id:141( 80 ), id:142( 1 ), id:147( 6 ), id:149( 1 ), id:193( 1 ), id:194( 1 ), id:217( 1 ), id:230( 3 ), id:232( 1 ), id:233( 1 ), id:255( 2 ), id:257( 39 ), id:260( 5 ), id:263( 4 ), id:264( 1 )]
+[INFO] SLinkClusterer - clusters together: 277 / 277
+[INFO] PocketPredictor - PREDICTING POCKETS.... ====================================
+[INFO] PocketPredictor - SAS POINTS: 8202
+[INFO] PocketPredictor - LIGANDABLE POINTS: 277
+[INFO] PocketPredictor - CLUSTERS: 21
+[INFO] PocketPredictor - FILTERED CLUSTERS: 9
+[INFO] PocketPredictor - pocket 1 -  surf_atoms: 100   points:  85   score:   31.2
+[INFO] PocketPredictor - pocket 2 -  surf_atoms: 101   points:  80   score:   31.1
+[INFO] PocketPredictor - pocket 3 -  surf_atoms:  49   points:  36   score:   13.0
+[INFO] PocketPredictor - pocket 4 -  surf_atoms:  40   points:  39   score:   12.8
+[INFO] PocketPredictor - pocket 5 -  surf_atoms:  17   points:   6   score:    2.1
+[INFO] PocketPredictor - pocket 6 -  surf_atoms:  11   points:   4   score:    2.0
+[INFO] PocketPredictor - pocket 7 -  surf_atoms:  16   points:   5   score:    1.5
+[INFO] PocketPredictor - pocket 8 -  surf_atoms:  13   points:   4   score:    1.0
+[INFO] PocketPredictor - pocket 9 -  surf_atoms:  14   points:   3   score:    0.9
+[INFO] PredictionVisualizer - copying [/Users/kattayunensafitakaldani/Documents/P2RANK/malariaPDB/1NHG.pdb] to [/Users/kattayunensafitakaldani/Documents/P2RANK/Output/1NHG/visualizations/data/1NHG.pdb]
+[INFO] Console - predicting pockets finished in 0 hours 0 minutes 3.749 seconds
+[INFO] Console - results saved to directory [/Users/kattayunensafitakaldani/Documents/P2RANK/Output/1NHG]
+[INFO] Console - 
+[INFO] Console - Finished successfully in 0 hours 0 minutes 4.662 seconds.

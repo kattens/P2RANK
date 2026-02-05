@@ -1,0 +1,37 @@
+[INFO] Console - predicting pockets for proteins from dataset [Q9U466]
+[INFO] PredictPocketsRoutine - outdir: /Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/Q9U466
+[INFO] Model - Loading model from directory (v3 format): /Users/kattayunensafitakaldani/Documents/P2RANK/p2rank/models/default
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Dataset - processing dataset [Q9U466] using 0 threads
+[INFO] Dataset - 
+------------------------------------------------------------------------------------------------------------------------
+processing [Q9U466] (1/1)
+------------------------------------------------------------------------------------------------------------------------
+
+[INFO] Console - processing [Q9U466] (1/1)
+[INFO] Protein - loading protein [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/Q9U466]
+[INFO] PdbUtils - loading file [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/Q9U466]
+[INFO] Struct - all groups in chain A: 207
+[INFO] Struct - all groups in chain A: 207
+[INFO] Struct - 207 groups in chain A
+[INFO] Protein - structure atoms: 1675
+[INFO] Protein - protein   atoms: 1647
+[INFO] Protein - ignoring ligands
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Protein - SAS points: 4271
+[INFO] Protein - exposed protein atoms: 1177 of 1647
+[INFO] SLinkClusterer - clustering [31] elements
+[INFO] SLinkClusterer - clusters: [id:16( 27 ), id:23( 3 ), id:24( 1 )]
+[INFO] SLinkClusterer - clusters together: 31 / 31
+[INFO] PocketPredictor - PREDICTING POCKETS.... ====================================
+[INFO] PocketPredictor - SAS POINTS: 4271
+[INFO] PocketPredictor - LIGANDABLE POINTS: 31
+[INFO] PocketPredictor - CLUSTERS: 3
+[INFO] PocketPredictor - FILTERED CLUSTERS: 2
+[INFO] PocketPredictor - pocket 1 -  surf_atoms:  48   points:  27   score:    8.8
+[INFO] PocketPredictor - pocket 2 -  surf_atoms:   8   points:   3   score:    0.8
+[INFO] PredictionVisualizer - copying [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/Q9U466] to [/Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/Q9U466/visualizations/data/Q9U466]
+[INFO] Console - predicting pockets finished in 0 hours 0 minutes 2.412 seconds
+[INFO] Console - results saved to directory [/Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/Q9U466]
+[INFO] Console - 
+[INFO] Console - Finished successfully in 0 hours 0 minutes 3.313 seconds.

@@ -1,0 +1,31 @@
+open data/Q2KNY9
+surf
+hide solvent
+color protein #bdbdde
+color ligand magenta
+
+
+color name color_pocket1 #5c93e6
+color name color_pocket2 #9d47b3
+color name color_pocket3 #e65c5c
+
+name pocket1_atoms @@serial_number=2674 @@serial_number=2675 @@serial_number=2682 @@serial_number=2664 @@serial_number=924 @@serial_number=925 @@serial_number=935 @@serial_number=936 @@serial_number=940 @@serial_number=2677 @@serial_number=2683 @@serial_number=2686 @@serial_number=747 @@serial_number=1321 @@serial_number=1324 @@serial_number=1327 @@serial_number=1315 @@serial_number=758 @@serial_number=761 @@serial_number=1668 @@serial_number=1645 @@serial_number=1646 @@serial_number=753 @@serial_number=748 @@serial_number=906 @@serial_number=1615 @@serial_number=1669 @@serial_number=1689 @@serial_number=977 @@serial_number=1332 @@serial_number=1312 @@serial_number=1329 @@serial_number=1334 @@serial_number=1593 @@serial_number=1594 @@serial_number=1616 @@serial_number=1314 @@serial_number=1317 @@serial_number=1608 @@serial_number=1609
+color pocket1_atoms color_pocket1
+
+name pocket2_atoms @@serial_number=3480 @@serial_number=3482 @@serial_number=3145 @@serial_number=3452 @@serial_number=2037 @@serial_number=2038 @@serial_number=679 @@serial_number=680 @@serial_number=695 @@serial_number=696 @@serial_number=3165 @@serial_number=3176 @@serial_number=3180 @@serial_number=2692 @@serial_number=2694 @@serial_number=3169 @@serial_number=3173 @@serial_number=3174 @@serial_number=3449 @@serial_number=714 @@serial_number=3191 @@serial_number=3193 @@serial_number=752 @@serial_number=754
+color pocket2_atoms color_pocket2
+
+name pocket3_atoms @@serial_number=3345 @@serial_number=1327 @@serial_number=2682 @@serial_number=934 @@serial_number=2664 @@serial_number=924 @@serial_number=925 @@serial_number=935 @@serial_number=936 @@serial_number=3425 @@serial_number=3426 @@serial_number=2648 @@serial_number=3390 @@serial_number=3392 @@serial_number=3393 @@serial_number=2299 @@serial_number=2298 @@serial_number=2301 @@serial_number=3346 @@serial_number=3376 @@serial_number=3378
+color pocket3_atoms color_pocket3
+
+
+
+open data/Q2KNY9_points.pdb.gz
+color by bfactor #2 palette lime:red  range 0,0.7
+
+
+set bgcolor #242455
+transparency 35
+graphics silhouettes true
+lighting full
+view

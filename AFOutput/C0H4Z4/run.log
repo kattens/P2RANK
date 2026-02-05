@@ -1,0 +1,75 @@
+[INFO] Console - predicting pockets for proteins from dataset [C0H4Z4]
+[INFO] PredictPocketsRoutine - outdir: /Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/C0H4Z4
+[INFO] Model - Loading model from directory (v3 format): /Users/kattayunensafitakaldani/Documents/P2RANK/p2rank/models/default
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Dataset - processing dataset [C0H4Z4] using 0 threads
+[INFO] Dataset - 
+------------------------------------------------------------------------------------------------------------------------
+processing [C0H4Z4] (1/1)
+------------------------------------------------------------------------------------------------------------------------
+
+[INFO] Console - processing [C0H4Z4] (1/1)
+[INFO] Protein - loading protein [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/C0H4Z4]
+[INFO] PdbUtils - loading file [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/C0H4Z4]
+[INFO] Struct - all groups in chain A: 1921
+[INFO] Struct - all groups in chain A: 1921
+[INFO] Struct - 1921 groups in chain A
+[INFO] Protein - structure atoms: 16626
+[INFO] Protein - protein   atoms: 16311
+[INFO] Protein - ignoring ligands
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Protein - SAS points: 51595
+[INFO] Protein - exposed protein atoms: 13626 of 16311
+[INFO] SLinkClusterer - clustering [478] elements
+[INFO] SLinkClusterer - clusters: [id:5( 16 ), id:16( 2 ), id:17( 2 ), id:18( 1 ), id:19( 1 ), id:20( 1 ), id:23( 1 ), id:24( 1 ), id:37( 10 ), id:46( 1 ), id:91( 1 ), id:103( 1 ), id:104( 2 ), id:108( 1 ), id:109( 2 ), id:110( 4 ), id:113( 6 ), id:122( 12 ), id:125( 7 ), id:126( 2 ), id:127( 7 ), id:129( 16 ), id:135( 2 ), id:137( 20 ), id:145( 21 ), id:155( 5 ), id:162( 10 ), id:169( 5 ), id:172( 13 ), id:177( 1 ), id:185( 1 ), id:188( 1 ), id:197( 1 ), id:204( 1 ), id:205( 1 ), id:206( 1 ), id:210( 13 ), id:219( 8 ), id:220( 2 ), id:222( 2 ), id:223( 2 ), id:224( 5 ), id:225( 1 ), id:226( 2 ), id:228( 1 ), id:229( 1 ), id:245( 21 ), id:246( 2 ), id:250( 5 ), id:251( 1 ), id:252( 5 ), id:256( 4 ), id:257( 3 ), id:265( 1 ), id:278( 1 ), id:291( 4 ), id:300( 1 ), id:326( 1 ), id:328( 2 ), id:329( 1 ), id:333( 3 ), id:334( 14 ), id:339( 10 ), id:342( 10 ), id:346( 10 ), id:349( 1 ), id:352( 16 ), id:353( 8 ), id:362( 5 ), id:369( 1 ), id:376( 31 ), id:390( 6 ), id:394( 11 ), id:421( 2 ), id:445( 13 ), id:447( 2 ), id:450( 2 ), id:455( 8 ), id:458( 1 ), id:461( 24 ), id:469( 7 ), id:472( 8 ), id:473( 15 ), id:477( 1 )]
+[INFO] SLinkClusterer - clusters together: 478 / 478
+[INFO] PocketPredictor - PREDICTING POCKETS.... ====================================
+[INFO] PocketPredictor - SAS POINTS: 51595
+[INFO] PocketPredictor - LIGANDABLE POINTS: 478
+[INFO] PocketPredictor - CLUSTERS: 84
+[INFO] PocketPredictor - FILTERED CLUSTERS: 40
+[INFO] PocketPredictor - pocket 1 -  surf_atoms:  28   points:  31   score:   12.0
+[INFO] PocketPredictor - pocket 2 -  surf_atoms:  19   points:  20   score:   10.4
+[INFO] PocketPredictor - pocket 3 -  surf_atoms:  43   points:  24   score:   10.0
+[INFO] PocketPredictor - pocket 4 -  surf_atoms:  23   points:  16   score:    7.7
+[INFO] PocketPredictor - pocket 5 -  surf_atoms:  40   points:  21   score:    7.3
+[INFO] PocketPredictor - pocket 6 -  surf_atoms:  28   points:  14   score:    6.1
+[INFO] PocketPredictor - pocket 7 -  surf_atoms:  30   points:  21   score:    6.0
+[INFO] PocketPredictor - pocket 8 -  surf_atoms:  34   points:  16   score:    5.7
+[INFO] PocketPredictor - pocket 9 -  surf_atoms:  37   points:  16   score:    5.7
+[INFO] PocketPredictor - pocket10 -  surf_atoms:  24   points:  13   score:    5.0
+[INFO] PocketPredictor - pocket11 -  surf_atoms:  23   points:  12   score:    4.8
+[INFO] PocketPredictor - pocket12 -  surf_atoms:  15   points:  11   score:    4.7
+[INFO] PocketPredictor - pocket13 -  surf_atoms:  24   points:  15   score:    4.7
+[INFO] PocketPredictor - pocket14 -  surf_atoms:  35   points:  10   score:    4.4
+[INFO] PocketPredictor - pocket15 -  surf_atoms:  25   points:  13   score:    4.4
+[INFO] PocketPredictor - pocket16 -  surf_atoms:  31   points:  10   score:    4.3
+[INFO] PocketPredictor - pocket17 -  surf_atoms:  17   points:   7   score:    4.1
+[INFO] PocketPredictor - pocket18 -  surf_atoms:  23   points:  13   score:    4.1
+[INFO] PocketPredictor - pocket19 -  surf_atoms:  17   points:   8   score:    3.6
+[INFO] PocketPredictor - pocket20 -  surf_atoms:  26   points:  10   score:    3.4
+[INFO] PocketPredictor - pocket21 -  surf_atoms:  25   points:  10   score:    3.4
+[INFO] PocketPredictor - pocket22 -  surf_atoms:  25   points:   8   score:    3.1
+[INFO] PocketPredictor - pocket23 -  surf_atoms:  27   points:   6   score:    3.1
+[INFO] PocketPredictor - pocket24 -  surf_atoms:  19   points:  10   score:    2.9
+[INFO] PocketPredictor - pocket25 -  surf_atoms:  32   points:   7   score:    2.9
+[INFO] PocketPredictor - pocket26 -  surf_atoms:  21   points:   8   score:    2.3
+[INFO] PocketPredictor - pocket27 -  surf_atoms:  17   points:   8   score:    2.3
+[INFO] PocketPredictor - pocket28 -  surf_atoms:  24   points:   7   score:    2.3
+[INFO] PocketPredictor - pocket29 -  surf_atoms:  20   points:   5   score:    2.2
+[INFO] PocketPredictor - pocket30 -  surf_atoms:  23   points:   5   score:    2.0
+[INFO] PocketPredictor - pocket31 -  surf_atoms:  10   points:   4   score:    2.0
+[INFO] PocketPredictor - pocket32 -  surf_atoms:   8   points:   5   score:    2.0
+[INFO] PocketPredictor - pocket33 -  surf_atoms:  23   points:   5   score:    2.0
+[INFO] PocketPredictor - pocket34 -  surf_atoms:  13   points:   3   score:    1.9
+[INFO] PocketPredictor - pocket35 -  surf_atoms:  15   points:   4   score:    1.7
+[INFO] PocketPredictor - pocket36 -  surf_atoms:  14   points:   6   score:    1.7
+[INFO] PocketPredictor - pocket37 -  surf_atoms:  16   points:   5   score:    1.5
+[INFO] PocketPredictor - pocket38 -  surf_atoms:   8   points:   5   score:    1.4
+[INFO] PocketPredictor - pocket39 -  surf_atoms:  16   points:   4   score:    1.2
+[INFO] PocketPredictor - pocket40 -  surf_atoms:   9   points:   3   score:    0.7
+[INFO] PredictionVisualizer - copying [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/C0H4Z4] to [/Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/C0H4Z4/visualizations/data/C0H4Z4]
+[INFO] Console - predicting pockets finished in 0 hours 0 minutes 5.196 seconds
+[INFO] Console - results saved to directory [/Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/C0H4Z4]
+[INFO] Console - 
+[INFO] Console - Finished successfully in 0 hours 0 minutes 6.125 seconds.

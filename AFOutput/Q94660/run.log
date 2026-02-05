@@ -1,0 +1,32 @@
+[INFO] Console - predicting pockets for proteins from dataset [Q94660]
+[INFO] PredictPocketsRoutine - outdir: /Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/Q94660
+[INFO] Model - Loading model from directory (v3 format): /Users/kattayunensafitakaldani/Documents/P2RANK/p2rank/models/default
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Dataset - processing dataset [Q94660] using 0 threads
+[INFO] Dataset - 
+------------------------------------------------------------------------------------------------------------------------
+processing [Q94660] (1/1)
+------------------------------------------------------------------------------------------------------------------------
+
+[INFO] Console - processing [Q94660] (1/1)
+[INFO] Protein - loading protein [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/Q94660]
+[INFO] PdbUtils - loading file [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/Q94660]
+[INFO] Struct - all groups in chain A: 316
+[INFO] Struct - all groups in chain A: 316
+[INFO] Struct - 316 groups in chain A
+[INFO] Protein - structure atoms: 2459
+[INFO] Protein - protein   atoms: 2433
+[INFO] Protein - ignoring ligands
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Protein - SAS points: 7736
+[INFO] Protein - exposed protein atoms: 1949 of 2433
+[INFO] PocketPredictor - PREDICTING POCKETS.... ====================================
+[INFO] PocketPredictor - SAS POINTS: 7736
+[INFO] PocketPredictor - LIGANDABLE POINTS: 1
+[INFO] PocketPredictor - CLUSTERS: 1
+[INFO] PocketPredictor - FILTERED CLUSTERS: 0
+[INFO] PredictionVisualizer - copying [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/Q94660] to [/Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/Q94660/visualizations/data/Q94660]
+[INFO] Console - predicting pockets finished in 0 hours 0 minutes 2.596 seconds
+[INFO] Console - results saved to directory [/Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/Q94660]
+[INFO] Console - 
+[INFO] Console - Finished successfully in 0 hours 0 minutes 3.519 seconds.

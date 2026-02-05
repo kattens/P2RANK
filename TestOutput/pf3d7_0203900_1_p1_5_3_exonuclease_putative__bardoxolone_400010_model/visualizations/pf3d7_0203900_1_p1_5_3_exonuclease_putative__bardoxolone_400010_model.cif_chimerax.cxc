@@ -1,0 +1,43 @@
+open data/pf3d7_0203900_1_p1_5_3_exonuclease_putative__bardoxolone_400010_model.cif
+surf
+hide solvent
+color protein #bdbdde
+color ligand magenta
+
+
+color name color_pocket1 #5c93e6
+color name color_pocket2 #5d47b3
+color name color_pocket3 #ca5ce6
+color name color_pocket4 #b34788
+color name color_pocket5 #e65c5c
+color name color_pocket6 #b38847
+
+name pocket1_atoms @@serial_number=1528 @@serial_number=1529 @@serial_number=1531 @@serial_number=1406 @@serial_number=1527 @@serial_number=1560 @@serial_number=1785 @@serial_number=1801 @@serial_number=1802 @@serial_number=1503 @@serial_number=1803 @@serial_number=1405 @@serial_number=1786 @@serial_number=1787 @@serial_number=1789 @@serial_number=1369 @@serial_number=1374 @@serial_number=1559 @@serial_number=1561 @@serial_number=3438 @@serial_number=970 @@serial_number=1367 @@serial_number=1368 @@serial_number=1370 @@serial_number=1630 @@serial_number=1001 @@serial_number=1003 @@serial_number=1004 @@serial_number=999 @@serial_number=1000 @@serial_number=1002 @@serial_number=1602 @@serial_number=1604 @@serial_number=976 @@serial_number=961 @@serial_number=972 @@serial_number=1795 @@serial_number=977 @@serial_number=973 @@serial_number=998
+color pocket1_atoms color_pocket1
+
+name pocket2_atoms @@serial_number=3150 @@serial_number=3151 @@serial_number=3153 @@serial_number=3125 @@serial_number=3127 @@serial_number=4716 @@serial_number=4718 @@serial_number=4688 @@serial_number=4686 @@serial_number=4783 @@serial_number=4784 @@serial_number=4782 @@serial_number=3166 @@serial_number=4691 @@serial_number=3123 @@serial_number=3164 @@serial_number=4604 @@serial_number=3155 @@serial_number=4721 @@serial_number=4724 @@serial_number=4728 @@serial_number=4720
+color pocket2_atoms color_pocket2
+
+name pocket3_atoms @@serial_number=1822 @@serial_number=1745 @@serial_number=1820 @@serial_number=1878 @@serial_number=1853 @@serial_number=4457 @@serial_number=4502 @@serial_number=4454 @@serial_number=4501 @@serial_number=1729 @@serial_number=1730 @@serial_number=1844 @@serial_number=1845
+color pocket3_atoms color_pocket3
+
+name pocket4_atoms @@serial_number=3470 @@serial_number=3622 @@serial_number=3834 @@serial_number=3445 @@serial_number=3446 @@serial_number=3447 @@serial_number=3646 @@serial_number=3776 @@serial_number=3692 @@serial_number=3766 @@serial_number=3775 @@serial_number=3621
+color pocket4_atoms color_pocket4
+
+name pocket5_atoms @@serial_number=1031 @@serial_number=1583 @@serial_number=1584 @@serial_number=1585 @@serial_number=1070 @@serial_number=1136 @@serial_number=1137 @@serial_number=1025 @@serial_number=1051 @@serial_number=1150 @@serial_number=1151 @@serial_number=1030 @@serial_number=1032
+color pocket5_atoms color_pocket5
+
+name pocket6_atoms @@serial_number=3198 @@serial_number=3200 @@serial_number=4545 @@serial_number=4574 @@serial_number=4576 @@serial_number=3202 @@serial_number=4571 @@serial_number=4546 @@serial_number=3190 @@serial_number=4775 @@serial_number=4777 @@serial_number=4535 @@serial_number=4537 @@serial_number=3187
+color pocket6_atoms color_pocket6
+
+
+
+open data/pf3d7_0203900_1_p1_5_3_exonuclease_putative__bardoxolone_400010_model.cif_points.pdb.gz
+color by bfactor #2 palette lime:red  range 0,0.7
+
+
+set bgcolor #242455
+transparency 35
+graphics silhouettes true
+lighting full
+view

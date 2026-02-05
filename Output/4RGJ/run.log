@@ -1,0 +1,40 @@
+[INFO] Console - predicting pockets for proteins from dataset [4RGJ.pdb]
+[INFO] PredictPocketsRoutine - outdir: /Users/kattayunensafitakaldani/Documents/P2RANK/Output/4RGJ
+[INFO] Model - Loading model from directory (v3 format): /Users/kattayunensafitakaldani/Documents/P2RANK/p2rank/models/default
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Dataset - processing dataset [4RGJ.pdb] using 0 threads
+[INFO] Dataset - 
+------------------------------------------------------------------------------------------------------------------------
+processing [4RGJ.pdb] (1/1)
+------------------------------------------------------------------------------------------------------------------------
+
+[INFO] Console - processing [4RGJ.pdb] (1/1)
+[INFO] Protein - loading protein [/Users/kattayunensafitakaldani/Documents/P2RANK/malariaPDB/4RGJ.pdb]
+[INFO] PdbUtils - loading file [/Users/kattayunensafitakaldani/Documents/P2RANK/malariaPDB/4RGJ.pdb]
+[INFO] Struct - all groups in chain A: 463
+[INFO] Struct - all groups in chain A: 463
+[INFO] Struct - 463 groups in chain A
+[INFO] Protein - structure atoms: 3717
+[INFO] Protein - protein   atoms: 3606
+[INFO] Protein - ignoring ligands
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Protein - SAS points: 7087
+[INFO] Protein - exposed protein atoms: 2349 of 3606
+[INFO] SLinkClusterer - clustering [41] elements
+[INFO] SLinkClusterer - clusters: [id:4( 2 ), id:6( 1 ), id:7( 2 ), id:11( 1 ), id:13( 2 ), id:14( 1 ), id:15( 2 ), id:17( 4 ), id:21( 1 ), id:24( 6 ), id:26( 3 ), id:29( 3 ), id:34( 9 ), id:37( 1 ), id:38( 1 ), id:39( 1 ), id:40( 1 )]
+[INFO] SLinkClusterer - clusters together: 41 / 41
+[INFO] PocketPredictor - PREDICTING POCKETS.... ====================================
+[INFO] PocketPredictor - SAS POINTS: 7087
+[INFO] PocketPredictor - LIGANDABLE POINTS: 41
+[INFO] PocketPredictor - CLUSTERS: 17
+[INFO] PocketPredictor - FILTERED CLUSTERS: 5
+[INFO] PocketPredictor - pocket 1 -  surf_atoms:  30   points:   9   score:    2.8
+[INFO] PocketPredictor - pocket 2 -  surf_atoms:  30   points:   6   score:    2.3
+[INFO] PocketPredictor - pocket 3 -  surf_atoms:  12   points:   4   score:    2.2
+[INFO] PocketPredictor - pocket 4 -  surf_atoms:  14   points:   3   score:    1.4
+[INFO] PocketPredictor - pocket 5 -  surf_atoms:  10   points:   3   score:    1.1
+[INFO] PredictionVisualizer - copying [/Users/kattayunensafitakaldani/Documents/P2RANK/malariaPDB/4RGJ.pdb] to [/Users/kattayunensafitakaldani/Documents/P2RANK/Output/4RGJ/visualizations/data/4RGJ.pdb]
+[INFO] Console - predicting pockets finished in 0 hours 0 minutes 2.693 seconds
+[INFO] Console - results saved to directory [/Users/kattayunensafitakaldani/Documents/P2RANK/Output/4RGJ]
+[INFO] Console - 
+[INFO] Console - Finished successfully in 0 hours 0 minutes 3.650 seconds.

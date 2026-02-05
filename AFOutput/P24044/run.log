@@ -1,0 +1,37 @@
+[INFO] Console - predicting pockets for proteins from dataset [P24044]
+[INFO] PredictPocketsRoutine - outdir: /Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/P24044
+[INFO] Model - Loading model from directory (v3 format): /Users/kattayunensafitakaldani/Documents/P2RANK/p2rank/models/default
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Dataset - processing dataset [P24044] using 0 threads
+[INFO] Dataset - 
+------------------------------------------------------------------------------------------------------------------------
+processing [P24044] (1/1)
+------------------------------------------------------------------------------------------------------------------------
+
+[INFO] Console - processing [P24044] (1/1)
+[INFO] Protein - loading protein [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/P24044]
+[INFO] PdbUtils - loading file [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/P24044]
+[INFO] Struct - all groups in chain A: 149
+[INFO] Struct - all groups in chain A: 149
+[INFO] Struct - 149 groups in chain A
+[INFO] Protein - structure atoms: 1183
+[INFO] Protein - protein   atoms: 1169
+[INFO] Protein - ignoring ligands
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Protein - SAS points: 3334
+[INFO] Protein - exposed protein atoms: 893 of 1169
+[INFO] SLinkClusterer - clustering [20] elements
+[INFO] SLinkClusterer - clusters: [id:8( 16 ), id:19( 4 )]
+[INFO] SLinkClusterer - clusters together: 20 / 20
+[INFO] PocketPredictor - PREDICTING POCKETS.... ====================================
+[INFO] PocketPredictor - SAS POINTS: 3334
+[INFO] PocketPredictor - LIGANDABLE POINTS: 20
+[INFO] PocketPredictor - CLUSTERS: 2
+[INFO] PocketPredictor - FILTERED CLUSTERS: 2
+[INFO] PocketPredictor - pocket 1 -  surf_atoms:  19   points:  16   score:   10.3
+[INFO] PocketPredictor - pocket 2 -  surf_atoms:  10   points:   4   score:    1.9
+[INFO] PredictionVisualizer - copying [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/P24044] to [/Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/P24044/visualizations/data/P24044]
+[INFO] Console - predicting pockets finished in 0 hours 0 minutes 2.288 seconds
+[INFO] Console - results saved to directory [/Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/P24044]
+[INFO] Console - 
+[INFO] Console - Finished successfully in 0 hours 0 minutes 3.194 seconds.

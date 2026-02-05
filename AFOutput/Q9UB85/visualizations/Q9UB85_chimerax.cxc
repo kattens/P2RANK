@@ -1,0 +1,23 @@
+open data/Q9UB85
+surf
+hide solvent
+color protein #bdbdde
+color ligand magenta
+
+
+color name color_pocket1 #5c93e6
+
+name pocket1_atoms @@serial_number=350 @@serial_number=177 @@serial_number=179 @@serial_number=326 @@serial_number=331 @@serial_number=200 @@serial_number=201 @@serial_number=178 @@serial_number=189 @@serial_number=193 @@serial_number=181 @@serial_number=312 @@serial_number=314 @@serial_number=333 @@serial_number=334 @@serial_number=336 @@serial_number=1036 @@serial_number=1037 @@serial_number=301 @@serial_number=302 @@serial_number=1271 @@serial_number=1051 @@serial_number=1274 @@serial_number=311 @@serial_number=190 @@serial_number=1028 @@serial_number=1029 @@serial_number=1035 @@serial_number=1266 @@serial_number=1268 @@serial_number=202 @@serial_number=205 @@serial_number=213 @@serial_number=236 @@serial_number=307 @@serial_number=323 @@serial_number=355 @@serial_number=339 @@serial_number=341 @@serial_number=346 @@serial_number=352 @@serial_number=358 @@serial_number=207 @@serial_number=327 @@serial_number=561 @@serial_number=569 @@serial_number=565 @@serial_number=573
+color pocket1_atoms color_pocket1
+
+
+
+open data/Q9UB85_points.pdb.gz
+color by bfactor #2 palette lime:red  range 0,0.7
+
+
+set bgcolor #242455
+transparency 35
+graphics silhouettes true
+lighting full
+view

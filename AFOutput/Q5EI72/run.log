@@ -1,0 +1,53 @@
+[INFO] Console - predicting pockets for proteins from dataset [Q5EI72]
+[INFO] PredictPocketsRoutine - outdir: /Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/Q5EI72
+[INFO] Model - Loading model from directory (v3 format): /Users/kattayunensafitakaldani/Documents/P2RANK/p2rank/models/default
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Dataset - processing dataset [Q5EI72] using 0 threads
+[INFO] Dataset - 
+------------------------------------------------------------------------------------------------------------------------
+processing [Q5EI72] (1/1)
+------------------------------------------------------------------------------------------------------------------------
+
+[INFO] Console - processing [Q5EI72] (1/1)
+[INFO] Protein - loading protein [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/Q5EI72]
+[INFO] PdbUtils - loading file [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/Q5EI72]
+[INFO] Struct - all groups in chain A: 923
+[INFO] Struct - all groups in chain A: 923
+[INFO] Struct - 923 groups in chain A
+[INFO] Protein - structure atoms: 7741
+[INFO] Protein - protein   atoms: 7649
+[INFO] Protein - ignoring ligands
+[INFO] FeatureSetup - enabledFeatures: [chem, volsite, protrusion, bfactor, atom_table]
+[INFO] Protein - SAS points: 25847
+[INFO] Protein - exposed protein atoms: 6076 of 7649
+[INFO] SLinkClusterer - clustering [252] elements
+[INFO] SLinkClusterer - clusters: [id:10( 3 ), id:23( 1 ), id:24( 1 ), id:29( 1 ), id:34( 31 ), id:36( 1 ), id:48( 6 ), id:55( 20 ), id:57( 2 ), id:59( 2 ), id:69( 2 ), id:70( 1 ), id:91( 13 ), id:108( 1 ), id:109( 11 ), id:131( 66 ), id:142( 6 ), id:146( 4 ), id:164( 1 ), id:170( 1 ), id:176( 1 ), id:178( 3 ), id:185( 12 ), id:186( 8 ), id:200( 8 ), id:202( 3 ), id:216( 1 ), id:217( 1 ), id:218( 1 ), id:235( 4 ), id:242( 19 ), id:244( 11 ), id:250( 6 )]
+[INFO] SLinkClusterer - clusters together: 252 / 252
+[INFO] PocketPredictor - PREDICTING POCKETS.... ====================================
+[INFO] PocketPredictor - SAS POINTS: 25847
+[INFO] PocketPredictor - LIGANDABLE POINTS: 252
+[INFO] PocketPredictor - CLUSTERS: 33
+[INFO] PocketPredictor - FILTERED CLUSTERS: 18
+[INFO] PocketPredictor - pocket 1 -  surf_atoms:  64   points:  66   score:   26.9
+[INFO] PocketPredictor - pocket 2 -  surf_atoms:  48   points:  31   score:   15.8
+[INFO] PocketPredictor - pocket 3 -  surf_atoms:  26   points:  20   score:   11.3
+[INFO] PocketPredictor - pocket 4 -  surf_atoms:  35   points:  19   score:    6.4
+[INFO] PocketPredictor - pocket 5 -  surf_atoms:  44   points:  12   score:    5.4
+[INFO] PocketPredictor - pocket 6 -  surf_atoms:  24   points:  13   score:    4.3
+[INFO] PocketPredictor - pocket 7 -  surf_atoms:  18   points:  11   score:    3.7
+[INFO] PocketPredictor - pocket 8 -  surf_atoms:  13   points:   8   score:    3.6
+[INFO] PocketPredictor - pocket 9 -  surf_atoms:  14   points:  11   score:    3.3
+[INFO] PocketPredictor - pocket10 -  surf_atoms:  32   points:   8   score:    3.2
+[INFO] PocketPredictor - pocket11 -  surf_atoms:  24   points:   6   score:    2.7
+[INFO] PocketPredictor - pocket12 -  surf_atoms:  25   points:   4   score:    2.5
+[INFO] PocketPredictor - pocket13 -  surf_atoms:  23   points:   6   score:    2.3
+[INFO] PocketPredictor - pocket14 -  surf_atoms:  26   points:   6   score:    2.0
+[INFO] PocketPredictor - pocket15 -  surf_atoms:  14   points:   4   score:    1.5
+[INFO] PocketPredictor - pocket16 -  surf_atoms:  13   points:   3   score:    1.4
+[INFO] PocketPredictor - pocket17 -  surf_atoms:   8   points:   3   score:    1.2
+[INFO] PocketPredictor - pocket18 -  surf_atoms:  12   points:   3   score:    1.1
+[INFO] PredictionVisualizer - copying [/Users/kattayunensafitakaldani/Documents/P2RANK/Malaria/Q5EI72] to [/Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/Q5EI72/visualizations/data/Q5EI72]
+[INFO] Console - predicting pockets finished in 0 hours 0 minutes 3.940 seconds
+[INFO] Console - results saved to directory [/Users/kattayunensafitakaldani/Documents/P2RANK/AFOutput/Q5EI72]
+[INFO] Console - 
+[INFO] Console - Finished successfully in 0 hours 0 minutes 4.865 seconds.

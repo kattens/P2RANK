@@ -1,0 +1,2 @@
+name     ,  rank,   score, probability, sas_points, surf_atoms,   center_x,   center_y,   center_z, residue_ids, surf_atom_ids
+pocket1  ,     1,    7.29,       0.380,         54,         24,   -12.2059,    -4.5554,     6.2605, A_109 A_122 A_126 A_129 A_133 A_141 A_153 A_158 A_161 A_162 A_165, 888 889 890 990 993 1021 1050 1080 1143 1144 1145 1146 1147 1236 1237 1274 1280 1282 1283 1308 1309 1317 1318 1342

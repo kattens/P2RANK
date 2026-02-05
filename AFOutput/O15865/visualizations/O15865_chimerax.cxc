@@ -1,0 +1,63 @@
+open data/O15865
+surf
+hide solvent
+color protein #bdbdde
+color ligand magenta
+
+
+color name color_pocket1 #5c93e6
+color name color_pocket2 #474fb3
+color name color_pocket3 #7f5ce6
+color name color_pocket4 #8647b3
+color name color_pocket5 #d95ce6
+color name color_pocket6 #b34799
+color name color_pocket7 #e65c98
+color name color_pocket8 #b34753
+color name color_pocket9 #e67a5c
+color name color_pocket10 #b38247
+color name color_pocket11 #e6d45c
+
+name pocket1_atoms @@serial_number=1751 @@serial_number=1744 @@serial_number=1621 @@serial_number=1743 @@serial_number=1746 @@serial_number=1747 @@serial_number=1753 @@serial_number=1754 @@serial_number=1768 @@serial_number=1769 @@serial_number=1771 @@serial_number=811 @@serial_number=1755 @@serial_number=1576 @@serial_number=1777 @@serial_number=1776 @@serial_number=656 @@serial_number=659 @@serial_number=651 @@serial_number=653 @@serial_number=142 @@serial_number=147 @@serial_number=1580 @@serial_number=1597 @@serial_number=1596 @@serial_number=1609 @@serial_number=1608 @@serial_number=1263 @@serial_number=128 @@serial_number=667 @@serial_number=669 @@serial_number=660 @@serial_number=640 @@serial_number=642 @@serial_number=644 @@serial_number=650 @@serial_number=688 @@serial_number=637 @@serial_number=638 @@serial_number=1640 @@serial_number=687 @@serial_number=685 @@serial_number=630 @@serial_number=631 @@serial_number=632 @@serial_number=634 @@serial_number=635 @@serial_number=672 @@serial_number=1211 @@serial_number=1216 @@serial_number=793 @@serial_number=1229 @@serial_number=1233 @@serial_number=1639 @@serial_number=809 @@serial_number=810
+color pocket1_atoms color_pocket1
+
+name pocket2_atoms @@serial_number=571 @@serial_number=572 @@serial_number=573 @@serial_number=585 @@serial_number=1101 @@serial_number=1102 @@serial_number=1103 @@serial_number=1122 @@serial_number=2980 @@serial_number=789 @@serial_number=2977 @@serial_number=3669 @@serial_number=503 @@serial_number=3662 @@serial_number=3663 @@serial_number=3665 @@serial_number=3655 @@serial_number=3657 @@serial_number=3631 @@serial_number=2979 @@serial_number=3628 @@serial_number=3633 @@serial_number=519 @@serial_number=516 @@serial_number=518 @@serial_number=525 @@serial_number=1119 @@serial_number=3698 @@serial_number=3659 @@serial_number=3661 @@serial_number=3656 @@serial_number=3688 @@serial_number=3696 @@serial_number=570 @@serial_number=568 @@serial_number=560 @@serial_number=729 @@serial_number=752 @@serial_number=1087
+color pocket2_atoms color_pocket2
+
+name pocket3_atoms @@serial_number=1383 @@serial_number=1688 @@serial_number=1380 @@serial_number=1381 @@serial_number=1382 @@serial_number=1398 @@serial_number=1400 @@serial_number=1407 @@serial_number=1409 @@serial_number=1434 @@serial_number=1646 @@serial_number=1647 @@serial_number=1648 @@serial_number=1649 @@serial_number=1650 @@serial_number=1651 @@serial_number=1705 @@serial_number=1328 @@serial_number=1329 @@serial_number=1330 @@serial_number=1347 @@serial_number=1295 @@serial_number=1349 @@serial_number=1297 @@serial_number=1250 @@serial_number=1251 @@serial_number=1252 @@serial_number=1255 @@serial_number=1644 @@serial_number=1680 @@serial_number=1685 @@serial_number=1665 @@serial_number=1669 @@serial_number=1671
+color pocket3_atoms color_pocket3
+
+name pocket4_atoms @@serial_number=2918 @@serial_number=2886 @@serial_number=2885 @@serial_number=2907 @@serial_number=2910 @@serial_number=2912 @@serial_number=2842 @@serial_number=2840 @@serial_number=436 @@serial_number=426 @@serial_number=487 @@serial_number=2939 @@serial_number=3480 @@serial_number=2937 @@serial_number=2914 @@serial_number=2940 @@serial_number=439 @@serial_number=440 @@serial_number=443 @@serial_number=3403 @@serial_number=3379 @@serial_number=3387 @@serial_number=3400 @@serial_number=3402 @@serial_number=430 @@serial_number=434 @@serial_number=435 @@serial_number=3479 @@serial_number=3477 @@serial_number=3404 @@serial_number=458
+color pocket4_atoms color_pocket4
+
+name pocket5_atoms @@serial_number=374 @@serial_number=375 @@serial_number=480 @@serial_number=478 @@serial_number=479 @@serial_number=3793 @@serial_number=3822 @@serial_number=3824 @@serial_number=3841 @@serial_number=357 @@serial_number=505 @@serial_number=376 @@serial_number=354 @@serial_number=355 @@serial_number=353 @@serial_number=474 @@serial_number=476 @@serial_number=477 @@serial_number=493 @@serial_number=3796 @@serial_number=3799 @@serial_number=3794 @@serial_number=509 @@serial_number=504
+color pocket5_atoms color_pocket5
+
+name pocket6_atoms @@serial_number=127 @@serial_number=101 @@serial_number=130 @@serial_number=1905 @@serial_number=1907 @@serial_number=100 @@serial_number=103 @@serial_number=105 @@serial_number=128 @@serial_number=1611 @@serial_number=1612 @@serial_number=1919 @@serial_number=1921 @@serial_number=2116 @@serial_number=1889
+color pocket6_atoms color_pocket6
+
+name pocket7_atoms @@serial_number=2932 @@serial_number=2866 @@serial_number=2868 @@serial_number=3537 @@serial_number=3540 @@serial_number=2830 @@serial_number=4141 @@serial_number=4143 @@serial_number=3567 @@serial_number=3570 @@serial_number=3522 @@serial_number=3534 @@serial_number=2833 @@serial_number=2832 @@serial_number=2803 @@serial_number=2827 @@serial_number=2806 @@serial_number=2826
+color pocket7_atoms color_pocket7
+
+name pocket8_atoms @@serial_number=458 @@serial_number=1005 @@serial_number=1496 @@serial_number=459 @@serial_number=3451 @@serial_number=3454 @@serial_number=1527 @@serial_number=1528 @@serial_number=1002 @@serial_number=456 @@serial_number=453 @@serial_number=3411 @@serial_number=3453 @@serial_number=3421
+color pocket8_atoms color_pocket8
+
+name pocket9_atoms @@serial_number=68 @@serial_number=2186 @@serial_number=2187 @@serial_number=2153 @@serial_number=2343 @@serial_number=2341 @@serial_number=2344 @@serial_number=2345 @@serial_number=2347 @@serial_number=2372 @@serial_number=2151 @@serial_number=2152 @@serial_number=2155 @@serial_number=2160 @@serial_number=2167 @@serial_number=2184
+color pocket9_atoms color_pocket9
+
+name pocket10_atoms @@serial_number=1424 @@serial_number=1425 @@serial_number=3069 @@serial_number=1426 @@serial_number=2684 @@serial_number=2699 @@serial_number=3094 @@serial_number=3095 @@serial_number=3096 @@serial_number=1714 @@serial_number=1423 @@serial_number=3066 @@serial_number=1396 @@serial_number=1400 @@serial_number=1399 @@serial_number=1432 @@serial_number=1433 @@serial_number=1434 @@serial_number=1427
+color pocket10_atoms color_pocket10
+
+name pocket11_atoms @@serial_number=2005 @@serial_number=1813 @@serial_number=1821 @@serial_number=2022 @@serial_number=2566 @@serial_number=1512 @@serial_number=1508 @@serial_number=2585 @@serial_number=2009 @@serial_number=2011 @@serial_number=2012 @@serial_number=2013 @@serial_number=2014 @@serial_number=1815 @@serial_number=1819 @@serial_number=1820 @@serial_number=2020 @@serial_number=2021 @@serial_number=2045
+color pocket11_atoms color_pocket11
+
+
+
+open data/O15865_points.pdb.gz
+color by bfactor #2 palette lime:red  range 0,0.7
+
+
+set bgcolor #242455
+transparency 35
+graphics silhouettes true
+lighting full
+view

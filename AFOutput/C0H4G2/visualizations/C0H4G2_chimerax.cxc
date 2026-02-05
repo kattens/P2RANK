@@ -1,0 +1,35 @@
+open data/C0H4G2
+surf
+hide solvent
+color protein #bdbdde
+color ligand magenta
+
+
+color name color_pocket1 #5c93e6
+color name color_pocket2 #7d47b3
+color name color_pocket3 #e65cae
+color name color_pocket4 #b36847
+
+name pocket1_atoms @@serial_number=735 @@serial_number=1133 @@serial_number=1159 @@serial_number=1161 @@serial_number=727 @@serial_number=737 @@serial_number=758 @@serial_number=726 @@serial_number=1144 @@serial_number=1249 @@serial_number=1250 @@serial_number=1251 @@serial_number=149 @@serial_number=1162 @@serial_number=1163 @@serial_number=273 @@serial_number=276 @@serial_number=688 @@serial_number=704 @@serial_number=699 @@serial_number=701 @@serial_number=708 @@serial_number=292 @@serial_number=293 @@serial_number=275 @@serial_number=682 @@serial_number=126 @@serial_number=127 @@serial_number=129 @@serial_number=131 @@serial_number=133 @@serial_number=178 @@serial_number=179 @@serial_number=121 @@serial_number=123 @@serial_number=140 @@serial_number=141 @@serial_number=1158 @@serial_number=1160 @@serial_number=709 @@serial_number=707 @@serial_number=1132
+color pocket1_atoms color_pocket1
+
+name pocket2_atoms @@serial_number=1631 @@serial_number=772 @@serial_number=1419 @@serial_number=1421 @@serial_number=1630 @@serial_number=1126 @@serial_number=1135 @@serial_number=773 @@serial_number=747 @@serial_number=749 @@serial_number=1136
+color pocket2_atoms color_pocket2
+
+name pocket3_atoms @@serial_number=2097 @@serial_number=2080 @@serial_number=2076 @@serial_number=1552 @@serial_number=2070 @@serial_number=2074 @@serial_number=2078 @@serial_number=1532 @@serial_number=1523 @@serial_number=1525 @@serial_number=1027 @@serial_number=1028 @@serial_number=1032 @@serial_number=1519 @@serial_number=1029 @@serial_number=1533
+color pocket3_atoms color_pocket3
+
+name pocket4_atoms @@serial_number=981 @@serial_number=2123 @@serial_number=983 @@serial_number=2197 @@serial_number=1003 @@serial_number=1004 @@serial_number=2122 @@serial_number=2198 @@serial_number=980
+color pocket4_atoms color_pocket4
+
+
+
+open data/C0H4G2_points.pdb.gz
+color by bfactor #2 palette lime:red  range 0,0.7
+
+
+set bgcolor #242455
+transparency 35
+graphics silhouettes true
+lighting full
+view
